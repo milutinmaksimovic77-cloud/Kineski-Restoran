@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Главна јела</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="img/logo.jpg" width="40" /> Dragon Garden
+    </a>
+
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html" data-lang="home">Почетна</a>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-lang="menu">
+          Јеловник
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="predjela.html" data-lang="appetizers">Предјела</a></li>
+          <li><a class="dropdown-item active" href="glavno-jelo.html" data-lang="mainDishes">Главна јела</a></li>
+          <li><a class="dropdown-item" href="dezert.html" data-lang="desserts">Дезерти</a></li>
+          <li><a class="dropdown-item" href="pice.html" data-lang="drinks">Пиће</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item"><a class="nav-link" href="gallery.html" data-lang="gallery">Галерија</a></li>
+      <li class="nav-item"><a class="nav-link" href="about.html" data-lang="about">О нама</a></li>
+    </ul>
+
+    <div class="d-flex gap-2 ms-3">
+      <button class="btn btn-outline-light btn-sm" onclick="setLanguage('sr')">SR</button>
+      <button class="btn btn-outline-light btn-sm" onclick="setLanguage('en')">EN</button>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container my-5">
+  <h2 class="text-center mb-4" data-lang="mainDishes">Главна јела</h2>
+
+ 
+  <input
+    type="text"
+    id="search"
+    class="form-control mb-3"
+    placeholder="Претрага по називу"
+    data-lang-placeholder="searchPlaceholder"
+  />
+
+  <select id="sort" class="form-select mb-4">
+    <option value="name" data-lang="sortName">Сортирај по називу</option>
+    <option value="price" data-lang="sortPrice">Сортирај по цени</option>
+  </select>
+
+
+  <div id="menuItems" class="row"></div>
+
+  <!-- PDF -->
+  <a href="menu.pdf" class="btn btn-outline-danger mt-4" data-lang="downloadPdf">
+    Преузми јеловник (PDF)
+  </a>
+</div>
+
+
+<script src="js/data.js"></script>
+<script src="js/language.js"></script>
+<script src="js/menu.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

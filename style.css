@@ -1,0 +1,262 @@
+{
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #1a1a2e;  /* Тамно плава са љубичастим подтоном */
+  color: #e0d7f5;             /* Светло љубичаста за текст */
+  margin: 0;
+  overflow-y: scroll; /* Sprečava pomeranje pri pojavljivanju scrollbara */
+}
+
+.navbar {
+  background-color: #b000ac !important;  /* Љубичаста као и пре */
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.nav-link {
+  transition: 0.3s;
+  color: #e0d7f5;  /* Светло љубичаста */
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffc107 !important; /* Жута као hover */
+}
+
+
+.hero {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("../img/food1.jpg") center/cover no-repeat;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #e0d7f5;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #d0c3f2;
+}
+
+
+h2 {
+  font-weight: 600;
+  margin-bottom: 20px;
+  border-left: 5px solid #b000ac;
+  padding-left: 10px;
+  color: #f0e6ff;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.7);
+}
+
+
+.card {
+  background-color: #2e1a3e; /* Тамна љубичаста, пријатнија од беле */
+  color: #e0d7f5;           /* Светлија љубичаста за текст */
+  border: none;
+  box-shadow: 0 4px 15px rgba(176, 0, 172, 0.6);
+  transition: 0.3s;
+  border-radius: 12px;      /* Заобљени углови, лепши изглед */
+  padding: 15px;            /* Мали padding унутра */
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(176, 0, 172, 0.8);
+}
+
+
+.btn-danger {
+  background-color: #b000ac;
+  border: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-danger:hover {
+  background-color: #9b00a8;
+  box-shadow: 0 0 10px #b000ac;
+}
+
+.btn-outline-danger {
+  color: #b000ac;
+  border-color: #b000ac;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline-danger:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.list-group-item {
+  font-weight: 500;
+  color: #e0d7f5;
+}
+
+.list-group-item:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+#img {
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+.table {
+  background-color: #3a1951; /* Тамна љубичаста позадина за целу табелу */
+  border-radius: 12px;
+  overflow: hidden; /* да заобљени углови раде */
+}
+
+.table th {
+  background-color: #4e2a7a; /* Јача љубичаста у заглављу */
+  color: #f0e6ff;
+  border: none;
+  text-align: center;
+}
+
+.table td {
+  background-color: #2e1a3e; /* Тамнија љубичаста у ћелијама */
+  color: #e0d7f5;
+  vertical-align: middle;
+  text-align: center;
+  border: none;
+  padding: 12px 15px;
+}
+
+.table tr:hover td {
+  background-color: #5a3482; /* Hover ефекат */
+  color: #fff;
+  transition: background-color 0.3s ease;
+}
+
+
+footer {
+  margin-top: 50px;
+  font-size: 0.9rem;
+  background-color: #120a2d;
+  color: #dcd6f7;
+  text-align: center;
+}
+
+img.img-fluid {
+  transition: 0.3s;
+}
+
+img.img-fluid:hover {
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .card img {
+    height: 180px;
+  }
+}
+
+.dish-image {
+  width: 50%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+
+.dropdown-menu {
+  background-color: #b000ac;
+  border-color: #7a0074;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(176, 0, 172, 0.5);
+}
+
+.dropdown-item {
+  color: #fff;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: #ffc107;
+  color: #000;
+}
+
+@media (min-width: 992px) {
+  .navbar .dropdown:hover > .dropdown-menu {
+    display: block;
+  }
+}
+
+.navbar .dropdown-menu {
+  margin-top: 0;
+}
+
+/* Линкови и навигација */
+a,
+.nav-link {
+  color: #e0d7f5;
+  transition: color 0.3s ease;
+}
+
+a:hover,
+.nav-link:hover {
+  color: #ffc107;
+  text-decoration: underline;
+}
+
+
+#search, #sort {
+  background-color: #3a1951; 
+  color: #f0e9f5; 
+  border: 1px solid #b000ac; 
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+#search::placeholder {
+  color: #d4c5e8; 
+}
+
+/* Hover и фокус ефекти */
+#search:hover, #sort:hover, #search:focus, #sort:focus {
+  background-color: #551a8b; 
+  outline: none;
+  border-color: #ffc107; 
+  color: #fff;
+}
+
+
+.dropdown-item:focus,
+.dropdown-item.active,
+.dropdown-item:active {
+  background-color: #7a0074 !important; 
+  color: #fff !important;
+  outline: none;
+  box-shadow: none;
+}
